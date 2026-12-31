@@ -1,5 +1,7 @@
 # gym-site
 
-Versione compilata dell'app GYM, pubblicata con GitHub Pages su https://gym.n3r1-70.online.
+Demo pubblica dell'app GYM, pubblicata con GitHub Pages su https://gym.n3r1-70.online.
 
-I file sono generati dalla build: non modificarli a mano.
+Dati e scheda sono inventati. Ciò che si scrive resta nel browser di chi prova.
+
+I file sono generati da `npm run build:demo` nel repository dell'app: non modificarli a mano e non pubblicare qui la build normale, che contiene la scheda personale.
